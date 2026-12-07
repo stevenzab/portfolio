@@ -200,7 +200,7 @@ const HomePage = () => {
                 Me contacter
               </button>
               </Link>
-              <a href="/CV_ZABANDITH_STEVEN.pdf" download="CV_ZABANDITH_STEVEN.pdf">
+              <a href="/CV_Steven_Zabandith.pdf" download="CV_Steven_Zabandith.pdf">
                 <button className="border border-white/20 bg-white/5 text-white hover:bg-white/10 px-6 py-3 rounded-xl font-semibold transition backdrop-blur flex items-center gap-2">
                   <Download className="w-5 h-5" />
                   Télécharger CV
