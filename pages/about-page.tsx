@@ -146,6 +146,22 @@ const AboutPage = () => {
             <h2 className="text-2xl font-bold text-white">Mon Parcours</h2>
           </div>
           <div className="space-y-6">
+            <div className="border-l-4 border-red-500 pl-6">
+              <div className="flex items-center gap-2 mb-2">
+                <Calendar className="w-4 h-4 text-slate-400" />
+                <span className="text-sm text-slate-400">Mai 2026 - Août 2026</span>
+              </div>
+              <h3 className="font-bold text-lg text-white">Formation Cobol M2I</h3>
+              <p className="text-slate-300">
+                  Formation intensive au développement sur environnement mainframe IBM z/OS.
+                  Apprentissage du langage COBOL : structure des programmes, traitement de fichiers séquentiels et indexés (VSAM),
+                  gestion des tables, sous-programmes et bonnes pratiques de maintenance d’applications existantes.
+                  Prise en main de l’environnement TSO/ISPF, écriture et exécution de JCL pour les traitements batch.
+                  Accès aux données avec SQL embarqué sous DB2 et initiation au transactionnel avec CICS.
+                  Mise en pratique à travers des TP et un projet de synthèse reproduisant des traitements métiers
+                  (banque, assurance), avec tests, débogage et documentation.
+              </p>
+            </div>
             <div className="border-l-4 border-blue-500 pl-6">
               <div className="flex items-center gap-2 mb-2">
                 <Calendar className="w-4 h-4 text-slate-400" />
