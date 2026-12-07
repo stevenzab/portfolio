@@ -24,6 +24,29 @@ const HomePage = () => {
 
   const experiences = [
     {
+      title: "Développeur FullStack C# | .NET | .NETCore | .NET Framework | VB6",
+      company: "Loomis",
+      period: "Septembre 2026 - Now",
+      description: "Développement, maintenance et modernisation des applications métier de gestion et de traitement des valeurs.",
+      details: [
+        "Maintenance applicative :",
+        "Maintenance corrective et évolutive d'applications historiques en VB6 et .NET Framework.",
+        "Analyse et compréhension de code legacy pour corriger les anomalies et sécuriser les évolutions.",
+        "Traitement des incidents de production en lien avec les équipes support et métier.",
+        "Modernisation :",
+        "Migration progressive de modules VB6 / .NET Framework vers .NET Core.",
+        "Refactorisation du code existant pour améliorer la lisibilité, la maintenabilité et les performances.",
+        "Développement de nouvelles fonctionnalités en C# en respectant les principes SOLID.",
+        "Back-end et données :",
+        "Conception et évolution d'API et de services en C# / .NET Core.",
+        "Écriture et optimisation de requêtes SQL et de procédures stockées sous SQL Server.",
+        "Développement de traitements automatisés : imports/exports de données, génération de rapports.",
+        "Qualité et collaboration :",
+        "Rédaction de tests unitaires et participation aux revues de code.",
+        "Rédaction de documentation technique pour faciliter la reprise et la transmission du code.",
+      ]
+    },
+    {
       title: "Développeur FullStack C# | .NET8",
       company: "SPVIE ASSURANCE",
       period: "Novembre 2024 - Décembre 2025",
